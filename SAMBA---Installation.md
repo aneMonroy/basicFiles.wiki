@@ -11,7 +11,7 @@ Create a shared directory on Pi, can be anywhere. The command sets the sticky bi
 
 Configuration is done in smb.conf file.
 
-    $ sudo nano /etc/damba/smb.conf
+    $ sudo nano /etc/samba/smb.conf
 
 Add the following at the end of file
 
