@@ -1,4 +1,4 @@
-SET DATE
+# SET DATE
 To set date manually, without internet access use one of the following command
 
        $sudo date -s "Thu Aug  9 21:31:26 2012"
