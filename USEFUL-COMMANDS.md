@@ -11,3 +11,12 @@ Useful to set new keys in case of img copy. Reboot pi after.
      $ sudo systemctl restart vncserver-x11-serviced.service
      $ sudo rm /etc/ssh7ssh_host*
      $ sudo dpkg-reconfigure openssh-server
+
+# AUTOSTART APPS 
+File in which is configured the application or program to autostart
+
+     $ sudo nano /etc/xdg/lxsession/LXDE-pi/autostart
+
+add at the end of file something like
+
+    @python3 /home/pi/path/to_file.py
