@@ -20,3 +20,10 @@ File in which is configured the application or program to autostart
 add at the end of file something like
 
     @python3 /home/pi/path/to_file.py
+
+# DISABLE SCREEN SLEEP
+In command line and use autostart to add the following:
+ 
+     @xset s off
+     @xset -dpms
+
